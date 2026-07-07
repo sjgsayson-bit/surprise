@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Loviee 💜</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Italiana&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== SCENE 1 : THE DARK, THE FLASHLIGHT, THE ENVELOPE ===================== -->
+  <div id="dark-scene" class="scene">
+
+    <!-- tiny stars scattered in the dark, only visible through the flashlight -->
+    <div class="stars" id="stars"></div>
+
+    <!-- the envelope, hidden in the dark until the flashlight finds it -->
+    <div id="envelope" class="envelope" role="button" tabindex="0" aria-label="Open the envelope">
+      <div class="envelope-shadow"></div>
+      <div class="envelope-body">
+        <div class="envelope-flap"></div>
+        <div class="envelope-front"></div>
+        <div class="wax-seal">
+          <span>L</span>
+        </div>
+      </div>
+      <p class="find-hint">for Loviee</p>
+    </div>
+
+    <!-- the darkness overlay that hides everything except a circle around the cursor/finger -->
+    <div id="flashlight-overlay"></div>
+
+    <!-- first-touch hint for mobile -->
+    <p id="drag-hint">move your finger across the dark to find something ✨</p>
+  </div>
+
+  <!-- ===================== SCENE 2 : THE LIGHT, THE LETTER ===================== -->
+  <div id="light-scene" class="scene hidden">
+
+    <div class="light-burst" id="light-burst"></div>
+
+    <button id="reset-btn" aria-label="Close letter">✕</button>
+
+    <div class="letter-wrapper">
+      <div class="letter-header">
+        <p class="eyebrow">july 7 · today</p>
+        <h1 class="loviee-title">Loviee</h1>
+      </div>
+
+      <div class="letter-card">
+
+        <!-- the one cut-out picture, taped like a polaroid -->
+        <div class="polaroid">
+          <div class="tape tape-left"></div>
+          <div class="tape tape-right"></div>
+          <img src="photo.jpg" alt="Our photo" id="our-photo"
+               onerror="this.onerror=null; this.parentElement.classList.add('photo-missing');">
+          <p class="polaroid-caption">us, always</p>
+        </div>
+
+        <div class="letter-text" id="letter-text">
+          <p>HI LOVIEEEE Loviee,&nbsp; SO HERE I AM LOVIEEE SINCE TODAY IS ABOUT JULY 7 hehe other my post their lovely people in the story well palahi ko hehe&nbsp; you know what lovieee I wonder how I am so so lucky to have someone like you in my life. Out of the billions of people in this world, somehow our paths crossed, and somehow God wrote our story together. I don't know if it was fate, destiny, or simply His perfect plan, but I know with all my heart that meeting you has been one of the greatest blessings I will ever receive.</p>
+
+          <p>If someone asked me what the best thing that has ever been mine is, I would smile without even thinking because my answer has always been, and always will be, you. Not because I could ever own someone as precious as you, but because life gave me the privilege of calling you my best friend. You are truly the best thing that's ever been mine, and no amount of words will ever be enough to explain how much that means to me.</p>
+
+          <p>Before you came into my life, I thought friendship was simply about laughing together, sharing secrets, taking pictures, and making memories, but then you came along and showed me that friendship is so much deeper than that. You taught me that real friendship isn't about never fighting or never making mistakes. It's about choosing each other despite the misunderstandings, staying when things become difficult, listening before judging, understanding before assuming, showing empathy when one of us is hurting, and loving each other enough to never let temporary pain destroy something so beautiful.</p>
+
+          <p>Because of you, I learned that friendship isn't measured by how perfect it is but by how willing two people are to keep choosing each other every single day. Thank you for teaching me that kind of love. Thank you for teaching me that the strongest friendships are built with understanding, patience, empathy, forgiveness, and unconditional care.</p>
+
+          <p>You have healed parts of me that I never even told anyone were broken. There were wounds hidden so deeply inside my heart that I thought they would stay there forever, but somehow your kindness reached places my own words never could. You didn't heal me because you always knew the right things to say, you healed me simply because you stayed. You listened. You understood me even when I couldn't understand myself.</p>
+
+          <p>You reminded me that I didn't always have to be strong because whenever I became tired, you quietly became my strength. Whenever I doubted myself, you believed in me. Whenever I felt like giving up, you unknowingly became another reason why I kept going. You made me realize that I deserve to be loved exactly as I am, and because of you, I slowly became stronger than the version of myself I used to be.</p>
+
+          <p>Loviee, I hope you know that you saved me in ways you'll probably never realize, and I don't think I'll ever stop thanking God for placing someone like you in my life loviee.</p>
+
+          <p>I have met so many people throughout my life. I have friends I laugh with, classmates I enjoy spending time with, and people whose company I genuinely appreciate, but no matter how many people come into my life, no matter how many friendships I build or memories I create with others, at the end of every day, you're still the one I come home to. Because you are my home lovieeee.</p>
+
+          <p>Home isn't always a place with walls or a roof. Sometimes home is a person who makes your heart feel safe enough to rest. Home is someone who accepts every version of you the happy one, the broken one, the loud one, the quiet one, the one who's full of hope and even the one who's completely falling apart. Home is where you don't have to pretend you're okay because someone already understands your silence. That's what you've become to me po.</p>
+
+          <p>You are my home, Loviee. No matter where life takes us, no matter how busy our schedules become, no matter how many new people we meet or how much our lives change, I know my heart will always find its way back to you because home is never something you forget. You are my comfort after every storm, my peace after every chaos, my safest place whenever life becomes overwhelming.</p>
+
+          <p>Whenever something wonderful happens, you're the first person I want to tell. Whenever something hurts, you're the first person I want to run to. Whenever I feel lost, somehow talking to you makes everything feel lighter. That's the kind of person you are in my life, and I hope you never forget how deeply loved and appreciated you are po lovieeee.</p>
+
+          <p>Sometimes I wish I could let you see yourself through my eyes because maybe then you would finally understand just how amazing you truly are. You would see the gentle heart that makes everyone around you feel loved, the kindness that asks for nothing in return, the beautiful soul that changes people's lives without even realizing it, the strength you carry even on the days you think you're weak, and the light you bring into every room you walk into.</p>
+
+          <p>You may not always notice it, but your existence alone has made my life brighter. You became the answer to prayers I didn't even know I was praying. God knew I needed someone exactly like you before I ever realized it myself. I never needed you to be perfect because I love every version of you. I love you when you're happy, when you're sad, when you're confident, when you're scared, when you're laughing so hard you can't breathe, and even when you're crying because life feels unfair. That's what family feels like, and that's exactly what you've become to me.</p>
+
+          <p>We've been through moments that tested us. We've misunderstood each other, we've made mistakes, we've had days where emotions spoke louder than words, but looking back now, I wouldn't erase any of those moments because they taught me just how precious our friendship really is. They taught me that love in friendship isn't proven when everything is easy. It's proven when two people choose understanding over pride, empathy over anger, forgiveness over resentment, and staying instead of leaving po.</p>
+
+          <p>Thank you for choosing me even when I wasn't easy to understand. Thank you for forgiving me when I made mistakes. Thank you for believing in the good in me even when I struggled to see it myself. Thank you for making me realize that no matter how difficult life becomes, I never have to face it alone because I have you lovieee.</p>
+
+          <p>I hope years from now, when we're older and our lives become busier than we could ever imagine, we'll still be laughing over the same silly jokes, calling each other Loviee, celebrating every achievement together, comforting each other through heartbreaks, and reminding one another that no matter what happens, we've always got each other. I don't just want you to be part of my memories — I want you to be part of every chapter that comes after this. I want people to look at us years from now and say, They're still best friends after everything they've been through. Because that's how much you mean to me po kaayo.</p>
+
+          <p>And if one day life ever becomes too heavy for you, if you ever begin questioning your worth or wondering whether anyone truly sees you, I hope you remember these words. I hope you remember that somewhere in this world, there is a girl whose life became infinitely brighter because you existed. Someone who thanks God for you in silent prayers. Someone whose heart feels at peace whenever you're around. Someone who found a home in you. Someone who became stronger because you loved her exactly as she was. That someone will always be me lovieee.</p>
+
+          <p>So if life ever asks me what my greatest blessing has been, I'll smile because the answer has never changed. It will always be you. Out of everything life has ever given me, you are still, and you will always be, the best thing that's ever been mine.</p>
+
+          <p>Thank you for being my healing, my strength, my answered prayer, my safe place, my comfort, my greatest blessing, and most of all, my home. I love you endlessly, Loviee, and no matter where life takes us, no matter how many people come and go, at the end of every single day, you're still the heart I come home to, and I always will be loviee.</p>
+
+          <p class="signoff">You are the best thing that ever been mine, lovieeee 💜</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- fireworks + finale message, triggered once the letter has been read to the end -->
+    <canvas id="fireworks-canvas"></canvas>
+    <div id="finale" class="finale">
+      <p class="finale-line1">I love you, Loviee</p>
+      <p class="finale-line2">you are the best thing in my life</p>
+    </div>
+  </div>
+
+  <!-- background music: replace music.mp3 with your own song file, kept in the same folder -->
+  <audio id="bg-music" src="music.mp3" loop preload="auto"></audio>
+  <button id="sound-toggle" aria-label="Toggle sound">🔈</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
